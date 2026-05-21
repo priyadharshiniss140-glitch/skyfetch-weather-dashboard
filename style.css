@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e0f0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+#weather-card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px 50px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+#temperature {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+#description {
+  font-size: 1.1rem;
+  color: #666;
+  text-transform: capitalize;
+}
